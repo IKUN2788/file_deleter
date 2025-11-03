@@ -1,3 +1,5 @@
+<img width="602" height="539" alt="image" src="https://github.com/user-attachments/assets/90274581-b412-4ae2-a1f9-1e0afa7153f3" />
+
 # 递归文件删除工具
 
 一个基于PyQt5的图形界面工具，用于递归删除指定目录中的所有文件，并可选择删除空的子目录。
